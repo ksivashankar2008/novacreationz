@@ -2,184 +2,154 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b12">
-  <meta name="description" content="Nova Creationz builds websites, e-commerce experiences, startup MVPs and business automation systems. Based in Rajapalayam, Tamil Nadu.">
-  <meta property="og:title" content="Nova Creationz — Build. Launch. Grow.">
-  <meta property="og:description" content="Websites, e-commerce and MVP development for ambitious startups and businesses.">
-  <title>Nova Creationz — Build. Launch. Grow.</title>
-  <link rel="icon" type="image/png" href="assets/nova-logo.png">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>NOVA CREATIONZ — MVP Development & Automation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-  <noscript><style>.menu-btn{display:none!important}#enquiry-form button[type=submit]{display:none}@media(max-width:780px){.site-header{position:relative}.nav-shell{height:auto;flex-wrap:wrap;padding:16px 0}.nav-links{display:flex;position:static;flex-direction:row;flex-wrap:wrap;padding:0;box-shadow:none;background:transparent;border:0}.nav-links>a:not(.button){padding:7px}.nav-cta{display:none}}</style></noscript>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
+<body>
+  <div class="noise"></div>
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
   <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="#top" aria-label="Nova Creationz home">
-        <span class="brand-symbol" aria-hidden="true"><img src="assets/nova-globe.png" alt=""></span>
-        <span class="brand-word">NOVA<span>CREATIONZ</span></span>
-      </a>
-      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
-      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
-        <a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
-        <a class="button button-small nav-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+    <a class="brand magnetic" href="#top" aria-label="Nova Creationz home">
+      <span class="brand-main">NOVA</span><span class="brand-sub">CREATIONZ</span>
+    </a>
+    <nav class="desktop-nav">
+      <a class="nav-link magnetic" href="#work">Works</a>
+      <a class="nav-link magnetic" href="#services">Services</a>
+      <a class="nav-link magnetic" href="#about">About</a>
+      <a class="nav-link magnetic" href="#contact">Contact</a>
+    </nav>
+    <div class="availability"><i></i> Available for work</div>
+    <button class="menu-btn" aria-label="Open menu"><span></span><span></span></button>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <div class="status"><i></i> Available for projects</div>
-          <h1 id="hero-heading">Build. Launch.<br><span class="blue-text">Grow.</span></h1>
-          <p class="hero-lead">We turn ideas into digital products.</p>
-          <p class="hero-description">High-performance websites, e-commerce experiences and startup MVPs — designed to get you moving and built to grow with you.</p>
-          <div class="hero-actions">
-            <a class="button" href="#contact">Let's build together <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-a"></div>
+      <div class="hero-orb orb-b"></div>
+     <div class="hero-logo-badge">
+  <div class="globe-aura"></div>
+
+  <div class="globe-orbit globe-orbit-1"></div>
+  <div class="globe-orbit globe-orbit-2"></div>
+  <div class="globe-orbit globe-orbit-3"></div>
+
+  
+
+  <div class="globe-dot dot-1"></div>
+  <div class="globe-dot dot-2"></div>
+  <div class="globe-dot dot-3"></div>
+</div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">MVP DEVELOPMENT × BUSINESS AUTOMATION</p>
+        <h1 class="hero-title">
+          <span class="line reveal">Ideas into</span>
+          <span class="line reveal delay">working <em>products.</em></span>
+        </h1>
+        <p class="hero-sub reveal delay2">We design, build and launch digital products for startups, founders and businesses ready to move.</p>
+      </div>
+      <div class="hero-bottom reveal delay3">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+        <span>01 / 04</span>
+      </div>
+      <div class="floating-chip chip-one">MVP</div>
+      <div class="floating-chip chip-two">AUTOMATION</div>
+      <div class="floating-chip chip-three">WEB APP</div>
+    </section>
+
+    <section id="work" class="works section">
+      <div class="section-head reveal">
+        <span class="mono">01 — SELECTED WORK</span>
+        <span class="muted">Products, platforms & experiments</span>
+      </div>
+      <div class="work-intro">
+        <h2 class="display reveal">We build things<br><span>people can use.</span></h2>
+        <p class="intro-copy reveal delay">Three products. Three different problems. One approach: keep the idea clear, build the useful version, then make it better.</p>
+      </div>
+
+      <div class="project-list">
+        <a class="project project-dark magnetic-card reveal" href="#streakheroes" data-project="streakheroes">
+          <div class="project-bg bg-one"></div>
+          <div class="project-image-wrap">
+            <img class="project-image" src="assets/streakheroes.png" alt="StreakHeroes product interface" loading="lazy">
           </div>
-        </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="orbit-scene">
-            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-            <div class="planet">
-              <div class="planet-shine"></div>
-              <div class="planet-mark"><img src="assets/nova-globe.png" alt=""></div>
-            </div>
-            <div class="orbit-front"></div>
-            <div class="star star-a"></div><div class="star star-b"></div><div class="star star-c"></div>
+          <div class="project-glow"></div>
+          <div class="project-info">
+            <div><span class="mono">01</span><h3>StreakHeroes</h3><p>Developer productivity platform</p></div>
+            <span class="project-arrow">↗</span>
           </div>
-        </div>
-      </div>
-      <div class="container hero-footer">
-        <div class="hero-capabilities"><span>Web development</span><span>E-commerce</span><span>MVP development</span></div>
-        <a href="#services" class="scroll-link">Discover what we do <span aria-hidden="true">↓</span></a>
+        </a>
+
+        <a class="project project-light magnetic-card reveal" href="#flowara" data-project="flowara">
+          <div class="project-bg bg-two"></div>
+          <div class="project-image-wrap">
+            <img class="project-image" src="assets/flowara.png" alt="Flowara product interface" loading="lazy">
+          </div>
+          <div class="project-glow"></div>
+          <div class="project-info">
+            <div><span class="mono">02</span><h3>Flowara</h3><p>Freelance business toolkit</p></div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="project project-dark magnetic-card reveal" href="#paws" data-project="paws">
+          <div class="project-bg bg-three"></div>
+          <div class="project-image-wrap paws-image-wrap">
+            <img class="project-image paws-image" src="assets/paws-connect.png" alt="PawsConnect rescue and adoption platform" loading="lazy">
+          </div>
+          <div class="project-glow"></div>
+          <div class="project-info">
+            <div><span class="mono">03</span><h3>Paws Connect</h3><p>Dog rescue & adoption platform</p></div>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
       </div>
     </section>
 
-    <section class="section container" id="services">
-      <div class="section-heading reveal">
-        <div><p class="kicker">Our services</p><h2>Built for your<br><span class="blue-text">next big move.</span></h2></div>
-        <p>From your first online presence to a full product launch, we build digital experiences with purpose, clarity and room to scale.</p>
-      </div>
-      <div class="services-grid">
-        <article class="service-card reveal">
-          <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
-          <h3>Website development</h3>
-          <p>Modern, responsive websites that tell your story, establish credibility and help turn visitors into customers.</p>
-          <ul><li>Business &amp; portfolio websites</li><li>Responsive, performance-focused design</li><li>Web applications &amp; portals</li></ul>
-          <a class="text-link service-link" data-service="Website development" href="#contact">Discuss your website <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="service-card reveal">
-          <div class="service-icon icon-commerce" aria-hidden="true"><span></span></div>
-          <h3>E-commerce development</h3>
-          <p>Build an online store that gives your products a place to shine and makes buying simple for your customers.</p>
-          <ul><li>Product catalogues &amp; storefronts</li><li>Cart &amp; checkout experiences</li><li>Commerce integrations</li></ul>
-          <a class="text-link service-link" data-service="E-commerce development" href="#contact">Discuss your store <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="service-card service-featured reveal">
-          <div class="service-icon icon-mvp" aria-hidden="true"><span></span><span></span><span></span></div>
-          <h3>MVP development</h3>
-          <p>Turn your startup idea into a focused, usable first product and learn from real users before investing in more.</p>
-          <ul><li>Idea validation &amp; scope</li><li>Rapid prototyping &amp; development</li><li>Launch-ready core features</li></ul>
-          <a class="text-link service-link" data-service="MVP development" href="#contact">Discuss your MVP <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-      <div class="additional-services reveal">
-        <div><h3>Business automation</h3><p>Connected workflows, dashboards and integrations that reduce repetitive work.</p><a class="text-link service-link" data-service="Business automation" href="#contact">Learn more <span aria-hidden="true">↗</span></a></div>
-        <div><h3>Product design &amp; web apps</h3><p>Clear interfaces for SaaS platforms, internal tools and complex digital products.</p><a class="text-link service-link" data-service="Product design & web applications" href="#contact">Learn more <span aria-hidden="true">↗</span></a></div>
+    <section id="services" class="services section">
+      <div class="section-head reveal"><span class="mono">02 — WHAT WE DO</span><span class="muted">From first sketch to first user</span></div>
+      <div class="services-title"><h2 class="display reveal">Small enough to move fast.<br><span>Smart enough to build right.</span></h2></div>
+      <div class="service-rows">
+        <article class="service reveal"><span class="mono">01</span><div><h3>MVP Development</h3><p>Turn an idea into a focused, usable first product without wasting time on features nobody needs.</p></div><b>↗</b></article>
+        <article class="service reveal"><span class="mono">02</span><div><h3>Business Automation</h3><p>Replace repetitive work with connected workflows, dashboards, integrations and smart systems.</p></div><b>↗</b></article>
+        <article class="service reveal"><span class="mono">03</span><div><h3>Web Applications</h3><p>Modern dashboards, SaaS platforms, portals and internal tools built around the actual workflow.</p></div><b>↗</b></article>
+        <article class="service reveal"><span class="mono">04</span><div><h3>Product Design</h3><p>Clear interfaces and product experiences that make complex ideas easier to understand and use.</p></div><b>↗</b></article>
       </div>
     </section>
 
-    <section id="work" class="section work-section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div><p class="kicker">Selected work</p><h2>Ideas made <span class="blue-text">real.</span></h2></div>
-          <p>Three products. Three different problems. One approach: build the useful version, then make it better.</p>
-        </div>
-        <div class="projects">
-          <article class="project project-featured reveal" id="streakheroes">
-            <button class="project-art art-streak" type="button" data-project="streakheroes" aria-label="View StreakHeroes project preview">
-              <img src="assets/streakheroes.png" alt="StreakHeroes website showing a coding streak dashboard" width="1902" height="968" loading="lazy">
-              <span class="preview-tag" aria-hidden="true">View preview ↗</span>
-            </button>
-            <div class="project-copy">
-              <p class="project-type">Developer productivity platform</p>
-              <h3>StreakHeroes</h3>
-              <p>Helping developers build consistent coding habits, track progress and grow through friendly competition.</p>
-              <button class="text-link project-link" type="button" data-project="streakheroes">Explore project <span aria-hidden="true">↗</span></button>
-            </div>
-          </article>
-          <article class="project reveal" id="flowara">
-            <button class="project-art art-flow" type="button" data-project="flowara" aria-label="View Flowara project preview">
-              <img src="assets/flowara.png" alt="Flowara freelance business workspace website" width="1910" height="967" loading="lazy">
-              <span class="preview-tag" aria-hidden="true">View preview ↗</span>
-            </button>
-            <div class="project-copy"><p class="project-type">Freelance business toolkit</p><h3>Flowara</h3><p>One workspace for freelancers to manage clients, projects, proposals, pricing, invoices and payments.</p><button class="text-link project-link" type="button" data-project="flowara">Explore project <span aria-hidden="true">↗</span></button></div>
-          </article>
-          <article class="project reveal" id="paws">
-            <button class="project-art art-paws" type="button" data-project="paws" aria-label="View Paws Connect project preview">
-              <img src="assets/paws-connect.png" alt="PawsConnect dog rescue and adoption platform" width="1900" height="967" loading="lazy">
-              <span class="preview-tag" aria-hidden="true">View preview ↗</span>
-            </button>
-            <div class="project-copy"><p class="project-type">Dog rescue &amp; adoption platform</p><h3>Paws Connect</h3><p>A platform focused on dog rescue and adoption, connecting compassionate people with animals that need help.</p><button class="text-link project-link" type="button" data-project="paws">Explore project <span aria-hidden="true">↗</span></button></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="about">
+    <section id="about" class="about section">
+      <div class="section-head reveal"><span class="mono">03 — ABOUT</span><span class="muted">The studio</span></div>
       <div class="about-layout">
-        <div class="reveal"><p class="kicker">The studio</p><h2>More than a<br>website. <span class="blue-text">A partner.</span></h2></div>
-        <div class="about-copy reveal">
-          <p>Nova Creationz builds the digital products behind ideas — from MVPs and SaaS tools to websites and business automation systems.</p>
+        <h2 class="display reveal">We don't just<br><span>make websites.</span></h2>
+        <div class="about-copy reveal delay">
+          <p>We build the digital products behind ideas — from MVPs and SaaS tools to business automation systems.</p>
           <p>Our focus is simple: understand the problem, build the useful version, launch it, and learn from real users.</p>
-          <a href="#contact" class="text-link">Tell us what you're building <span aria-hidden="true">↗</span></a>
+          <div class="principles"><span>CLARITY</span><span>USEFULNESS</span><span>SPEED</span><span>DETAIL</span></div>
         </div>
-      </div>
-      <div class="process reveal">
-        <div class="process-heading"><p class="kicker">How we work</p><h3>From idea to launch.</h3></div>
-        <ol class="process-grid">
-          <li><span>01</span><h4>Discover</h4><p>Understand your goals, audience and priorities.</p></li>
-          <li><span>02</span><h4>Design</h4><p>Shape a clear, intuitive user experience.</p></li>
-          <li><span>03</span><h4>Build</h4><p>Develop the features that matter most.</p></li>
-          <li><span>04</span><h4>Launch</h4><p>Test, deliver and improve based on feedback.</p></li>
-        </ol>
       </div>
     </section>
 
-    <section id="contact" class="contact-section section">
-      <div class="container contact-layout">
-        <div class="contact-copy reveal"><p class="kicker">Let's build</p><h2>Have an idea?<br><span class="blue-text">Make it real.</span></h2><p>Tell us what you want to create. Let's find the right way to bring it to life.</p><a class="email-link" href="mailto:hello@novacreationz.com">hello@novacreationz.com <span aria-hidden="true">↗</span></a><p class="location">Rajapalayam, Tamil Nadu</p></div>
-        <form id="enquiry-form" class="enquiry-form reveal">
-          <h3>Start a project</h3>
-          <div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required maxlength="100"></div><div class="field"><label for="email">Email address</label><input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required maxlength="160"></div></div>
-          <div class="field"><label for="service">What can we help with?</label><select id="service" name="service" required><option value="">Select a service</option><option>Website development</option><option>E-commerce development</option><option>MVP development</option><option>Business automation</option><option>Product design &amp; web applications</option><option>Something else</option></select></div>
-          <div class="field"><label for="message">Tell us about your project</label><textarea id="message" name="message" rows="4" placeholder="Your goals, idea or requirements..." required maxlength="1800"></textarea></div>
-          <button class="button" type="submit">Prepare email enquiry <span aria-hidden="true">↗</span></button>
-          <p class="form-note">Opens your email app with your enquiry ready to send.</p>
-          <div class="form-feedback" id="form-feedback" hidden role="status">Your email draft is ready to open. If your email app doesn't open, <a id="draft-link" href="mailto:hello@novacreationz.com">try again</a> or <button id="copy-enquiry" type="button" class="inline-button">copy the enquiry</button>.</div>
-          <noscript><p class="form-note">JavaScript is needed to prepare the enquiry. Email us directly at <a href="mailto:hello@novacreationz.com">hello@novacreationz.com</a>.</p></noscript>
-        </form>
-      </div>
+    <section id="contact" class="manifesto">
+      <div class="manifesto-orb"></div>
+      <p class="mono reveal">04 — LET'S BUILD</p>
+      <h2 class="reveal">Have an idea?<br><em>Let's make it real.</em></h2>
+      <a href="mailto:hello@novacreationz.com" class="cta magnetic reveal delay">Start a project <span>↗</span></a>
     </section>
   </main>
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a class="brand" href="#top" aria-label="Nova Creationz home"><span class="brand-symbol" aria-hidden="true"><img src="assets/nova-globe.png" alt=""></span><span class="brand-word">NOVA<span>CREATIONZ</span></span></a>
-      <p>© <span id="year">2026</span> Nova Creationz</p><a href="#top" class="back-top">Back to top ↑</a>
-    </div>
+
+  <footer>
+    <div class="footer-brand"><strong>NOVA</strong> <span>CREATIONZ</span></div>
+    <div><span>Rajapalayam, Tamil Nadu</span><span>© 2026 NOVA CREATIONZ</span></div>
+    <div><a href="#top">Back to top ↑</a></div>
   </footer>
-  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-inner">
-      <button class="dialog-close" type="button" aria-label="Close project preview">×</button>
-      <p id="dialog-type" class="kicker"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p>
-      <img id="dialog-image" src="assets/streakheroes.png" alt="">
-      <a href="#contact" class="button" id="dialog-cta">Build a similar project <span aria-hidden="true">↗</span></a>
-    </div>
-  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>
