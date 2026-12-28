@@ -4,64 +4,70 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111111">
-  <title>NOVA CREATIONZ — MVP Development & Automation</title>
+  <meta name="description" content="Nova Creationz builds websites, e-commerce stores, startup MVPs and business automation systems in Rajapalayam, Tamil Nadu.">
+  <meta property="og:title" content="NOVA CREATIONZ — Ideas into working products.">
+  <meta property="og:description" content="Website development, e-commerce and MVP development for startups and businesses.">
+  <link rel="icon" type="image/png" href="assets/nova-logo.png">
+  <title>NOVA CREATIONZ — Website, E-commerce & MVP Development</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <noscript><style>@media(max-width:800px){.site-header{height:auto;position:relative;display:flex;flex-wrap:wrap;padding:13px 6vw}.site-header .menu-btn{display:none}.desktop-nav{position:static;display:flex;width:100%;gap:15px;flex-wrap:wrap;background:transparent;padding:0;border:0;box-shadow:none}.desktop-nav .nav-link{padding:5px 0;border:0}.hero{padding-top:30px}}</style></noscript>
 </head>
 <body>
-  <div class="noise"></div>
-  <div class="cursor"></div>
-  <div class="cursor-ring"></div>
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
   <header class="site-header">
     <a class="brand magnetic" href="#top" aria-label="Nova Creationz home">
       <span class="brand-main">NOVA</span><span class="brand-sub">CREATIONZ</span>
     </a>
-    <nav class="desktop-nav">
+    <nav class="desktop-nav" id="main-nav" aria-label="Main navigation">
       <a class="nav-link magnetic" href="#work">Works</a>
       <a class="nav-link magnetic" href="#services">Services</a>
       <a class="nav-link magnetic" href="#about">About</a>
       <a class="nav-link magnetic" href="#contact">Contact</a>
     </nav>
     <div class="availability"><i></i> Available for work</div>
-    <button class="menu-btn" aria-label="Open menu"><span></span><span></span></button>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero">
       <div class="hero-grid"></div>
       <div class="hero-orb orb-a"></div>
       <div class="hero-orb orb-b"></div>
-     <div class="hero-logo-badge">
-  <div class="globe-aura"></div>
-
-  <div class="globe-orbit globe-orbit-1"></div>
-  <div class="globe-orbit globe-orbit-2"></div>
-  <div class="globe-orbit globe-orbit-3"></div>
-
-  
-
-  <div class="globe-dot dot-1"></div>
-  <div class="globe-dot dot-2"></div>
-  <div class="globe-dot dot-3"></div>
-</div>
+      <div class="hero-logo-badge" aria-hidden="true">
+        <div class="globe-aura"></div>
+        <div class="globe-orbit globe-orbit-1"></div>
+        <div class="globe-orbit globe-orbit-2"></div>
+        <div class="globe-orbit globe-orbit-3"></div>
+        <div class="globe-core"><img src="assets/nova-globe.png" alt=""></div>
+        <div class="globe-dot dot-1"></div>
+        <div class="globe-dot dot-2"></div>
+        <div class="globe-dot dot-3"></div>
+      </div>
       <div class="hero-copy">
-        <p class="eyebrow reveal">MVP DEVELOPMENT × BUSINESS AUTOMATION</p>
+        <p class="eyebrow reveal">WEBSITES × E-COMMERCE × STARTUP MVPs</p>
         <h1 class="hero-title">
           <span class="line reveal">Ideas into</span>
           <span class="line reveal delay">working <em>products.</em></span>
         </h1>
         <p class="hero-sub reveal delay2">We design, build and launch digital products for startups, founders and businesses ready to move.</p>
+        <div class="hero-actions reveal delay3">
+          <a class="cta cta-primary magnetic" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+          <a class="hero-work-link magnetic" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
       <div class="hero-bottom reveal delay3">
-        <span>SCROLL TO EXPLORE</span>
+        <a href="#work">SCROLL TO EXPLORE</a>
         <span class="scroll-line"></span>
-        <span>01 / 04</span>
       </div>
       <div class="floating-chip chip-one">MVP</div>
-      <div class="floating-chip chip-two">AUTOMATION</div>
+      <div class="floating-chip chip-two">E-COMMERCE</div>
       <div class="floating-chip chip-three">WEB APP</div>
     </section>
 
@@ -76,10 +82,10 @@
       </div>
 
       <div class="project-list">
-        <a class="project project-dark magnetic-card reveal" href="#streakheroes" data-project="streakheroes">
+        <a class="project project-dark magnetic-card reveal" href="assets/streakheroes.png" data-project="streakheroes" aria-label="Explore StreakHeroes project">
           <div class="project-bg bg-one"></div>
           <div class="project-image-wrap">
-            <img class="project-image" src="assets/streakheroes.png" alt="StreakHeroes product interface" loading="lazy">
+            <img class="project-image" src="assets/streakheroes.png" alt="StreakHeroes product interface" width="1902" height="968" loading="lazy">
           </div>
           <div class="project-glow"></div>
           <div class="project-info">
@@ -88,10 +94,10 @@
           </div>
         </a>
 
-        <a class="project project-light magnetic-card reveal" href="#flowara" data-project="flowara">
+        <a class="project project-light magnetic-card reveal" href="assets/flowara.png" data-project="flowara" aria-label="Explore Flowara project">
           <div class="project-bg bg-two"></div>
           <div class="project-image-wrap">
-            <img class="project-image" src="assets/flowara.png" alt="Flowara product interface" loading="lazy">
+            <img class="project-image" src="assets/flowara.png" alt="Flowara product interface" width="1910" height="967" loading="lazy">
           </div>
           <div class="project-glow"></div>
           <div class="project-info">
@@ -100,10 +106,10 @@
           </div>
         </a>
 
-        <a class="project project-dark magnetic-card reveal" href="#paws" data-project="paws">
+        <a class="project project-dark magnetic-card reveal" href="assets/paws-connect.png" data-project="paws" aria-label="Explore Paws Connect project">
           <div class="project-bg bg-three"></div>
           <div class="project-image-wrap paws-image-wrap">
-            <img class="project-image paws-image" src="assets/paws-connect.png" alt="PawsConnect rescue and adoption platform" loading="lazy">
+            <img class="project-image paws-image" src="assets/paws-connect.png" alt="PawsConnect rescue and adoption platform" width="1900" height="967" loading="lazy">
           </div>
           <div class="project-glow"></div>
           <div class="project-info">
@@ -118,10 +124,12 @@
       <div class="section-head reveal"><span class="mono">02 — WHAT WE DO</span><span class="muted">From first sketch to first user</span></div>
       <div class="services-title"><h2 class="display reveal">Small enough to move fast.<br><span>Smart enough to build right.</span></h2></div>
       <div class="service-rows">
-        <article class="service reveal"><span class="mono">01</span><div><h3>MVP Development</h3><p>Turn an idea into a focused, usable first product without wasting time on features nobody needs.</p></div><b>↗</b></article>
-        <article class="service reveal"><span class="mono">02</span><div><h3>Business Automation</h3><p>Replace repetitive work with connected workflows, dashboards, integrations and smart systems.</p></div><b>↗</b></article>
-        <article class="service reveal"><span class="mono">03</span><div><h3>Web Applications</h3><p>Modern dashboards, SaaS platforms, portals and internal tools built around the actual workflow.</p></div><b>↗</b></article>
-        <article class="service reveal"><span class="mono">04</span><div><h3>Product Design</h3><p>Clear interfaces and product experiences that make complex ideas easier to understand and use.</p></div><b>↗</b></article>
+        <article class="service reveal"><span class="mono">01</span><div><h3>Website Development</h3><p>Modern, responsive business and portfolio websites designed to communicate clearly and convert visitors into enquiries.</p></div><a class="service-arrow" href="#contact" data-service="Website Development" aria-label="Discuss Website Development">↗</a></article>
+        <article class="service reveal"><span class="mono">02</span><div><h3>E-commerce Development</h3><p>Online stores with intuitive product catalogues, cart and checkout experiences, and commerce integrations.</p></div><a class="service-arrow" href="#contact" data-service="E-commerce Development" aria-label="Discuss E-commerce Development">↗</a></article>
+        <article class="service reveal"><span class="mono">03</span><div><h3>MVP Development</h3><p>Turn an idea into a focused, usable first product without wasting time on features nobody needs.</p></div><a class="service-arrow" href="#contact" data-service="MVP Development" aria-label="Discuss MVP Development">↗</a></article>
+        <article class="service reveal"><span class="mono">04</span><div><h3>Business Automation</h3><p>Replace repetitive work with connected workflows, dashboards, integrations and smart systems.</p></div><a class="service-arrow" href="#contact" data-service="Business Automation" aria-label="Discuss Business Automation">↗</a></article>
+        <article class="service reveal"><span class="mono">05</span><div><h3>Web Applications</h3><p>Modern dashboards, SaaS platforms, portals and internal tools built around the actual workflow.</p></div><a class="service-arrow" href="#contact" data-service="Web Applications" aria-label="Discuss Web Applications">↗</a></article>
+        <article class="service reveal"><span class="mono">06</span><div><h3>Product Design</h3><p>Clear interfaces and product experiences that make complex ideas easier to understand and use.</p></div><a class="service-arrow" href="#contact" data-service="Product Design" aria-label="Discuss Product Design">↗</a></article>
       </div>
     </section>
 
@@ -135,21 +143,65 @@
           <div class="principles"><span>CLARITY</span><span>USEFULNESS</span><span>SPEED</span><span>DETAIL</span></div>
         </div>
       </div>
+      <div class="process reveal">
+        <div class="process-title"><span class="mono">OUR PROCESS</span><h3>From idea to launch.</h3></div>
+        <ol>
+          <li><span class="mono">01</span><h4>Discover</h4><p>Understand the problem, audience and goals.</p></li>
+          <li><span class="mono">02</span><h4>Design</h4><p>Shape a clear, useful digital experience.</p></li>
+          <li><span class="mono">03</span><h4>Build</h4><p>Develop and test what matters most.</p></li>
+          <li><span class="mono">04</span><h4>Launch</h4><p>Deliver, learn and improve.</p></li>
+        </ol>
+      </div>
     </section>
 
     <section id="contact" class="manifesto">
       <div class="manifesto-orb"></div>
       <p class="mono reveal">04 — LET'S BUILD</p>
       <h2 class="reveal">Have an idea?<br><em>Let's make it real.</em></h2>
-      <a href="mailto:hello@novacreationz.com" class="cta magnetic reveal delay">Start a project <span>↗</span></a>
+      <p class="manifesto-sub reveal">Tell us what you want to build. Let's find the right way to bring it to life.</p>
+      <a href="mailto:novacreation2k26@gmail.com" class="cta cta-primary magnetic reveal delay" data-enquiry>Start a project <span aria-hidden="true">↗</span></a>
+      <a class="direct-email reveal delay2" href="mailto:novacreation2k26@gmail.com">novacreation2k26@gmail.com</a>
     </section>
   </main>
 
   <footer>
     <div class="footer-brand"><strong>NOVA</strong> <span>CREATIONZ</span></div>
-    <div><span>Rajapalayam, Tamil Nadu</span><span>© 2026 NOVA CREATIONZ</span></div>
+    <div><span>Rajapalayam, Tamil Nadu</span><span>© <span id="year">2026</span> NOVA CREATIONZ</span></div>
     <div><a href="#top">Back to top ↑</a></div>
   </footer>
-  <script src="script.js"></script>
+  <dialog id="project-dialog" class="nova-dialog" aria-labelledby="project-title">
+    <div class="dialog-body">
+      <button type="button" class="dialog-close" aria-label="Close project preview">×</button>
+      <p id="project-type" class="mono dialog-kicker"></p>
+      <h2 id="project-title"></h2>
+      <img id="project-preview" src="assets/streakheroes.png" alt="" width="1902" height="968">
+      <p id="project-description" class="dialog-description"></p>
+      <a class="cta cta-primary" href="#contact" id="project-enquiry">Build a similar project <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+  <dialog id="enquiry-dialog" class="nova-dialog enquiry-dialog" aria-labelledby="enquiry-title">
+    <div class="dialog-body">
+      <button type="button" class="dialog-close" aria-label="Close enquiry form">×</button>
+      <p class="mono dialog-kicker">LET'S BUILD</p>
+      <h2 id="enquiry-title">Start a project.</h2>
+      <p class="dialog-description">Tell us a little about what you want to create.</p>
+      <form id="enquiry-form">
+        <div class="field-grid">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Name"></label>
+          <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="160" placeholder="you@example.com"></label>
+        </div>
+        <label>What can we help with?<select name="service" id="enquiry-service" required>
+          <option value="">Select a service</option>
+          <option>Website Development</option><option>E-commerce Development</option><option>MVP Development</option>
+          <option>Business Automation</option><option>Web Applications</option><option>Product Design</option><option>Something else</option>
+        </select></label>
+        <label>Project details<textarea name="message" rows="4" required maxlength="1800" placeholder="Tell us about your idea, goals or requirements..."></textarea></label>
+        <button type="submit" class="cta cta-primary">Prepare email enquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Opens your email app with a draft ready for you to send.</p>
+        <p id="feedback" class="form-feedback" role="status" hidden>Draft prepared. If your email app doesn't open, <a id="draft-link" href="mailto:novacreation2k26@gmail.com">open the draft again</a> or <button type="button" id="copy-draft">copy your enquiry</button>.</p>
+      </form>
+    </div>
+  </dialog>
+  <script src="script.js" defer></script>
 </body>
 </html>
