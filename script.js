@@ -129,7 +129,7 @@ document.querySelectorAll('[data-project]').forEach(link => link.addEventListene
   if (!project) return;
   e.preventDefault();
   document.querySelector('#project-title').textContent = project.title;
-  document.querySelector('#project-type').textContent = project.type;
+  document.querySelector('#project-type').textContent = project.type + " · Under construction";
   document.querySelector('#project-description').textContent = project.description;
   const image = document.querySelector('#project-preview');
   image.src = project.img;
@@ -173,3 +173,28 @@ copyDraft.addEventListener('click', async () => {
   catch { copyDraft.textContent = 'copy unavailable — use the email link'; }
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+
+// Scroll-linked atmosphere. A single event-driven, passive rAF loop reads the
+// scroll position then updates only transform-based visual properties.
+const desktopParallax = matchMedia('(min-width: 801px) and (pointer: fine)');
+let scrollFrame = 0;
+function renderScroll() {
+  scrollFrame = 0;
+  const y = Math.max(0, window.scrollY);
+  const scrollRange = Math.max(1, root.scrollHeight - window.innerHeight);
+  root.style.setProperty('--scroll-progress', String(Math.min(1, y / scrollRange)));
+  const offset = desktopParallax.matches && !reduceMotion.matches
+    ? Math.min(y, hero.offsetHeight) : 0;
+  hero.style.setProperty('--hero-drift', `${offset * .18}px`);
+  hero.style.setProperty('--hero-grid-drift', `${offset * .08}px`);
+}
+function scheduleScroll() {
+  if (!scrollFrame) scrollFrame = requestAnimationFrame(renderScroll);
+}
+window.addEventListener('scroll', scheduleScroll, { passive: true });
+window.addEventListener('resize', scheduleScroll, { passive: true });
+window.addEventListener('load', scheduleScroll, { once: true });
+desktopParallax.addEventListener('change', scheduleScroll);
+reduceMotion.addEventListener('change', scheduleScroll);
+scheduleScroll();

@@ -219,3 +219,155 @@ body:has(.nova-dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){
   .motion-enabled .reveal:not(.visible){opacity:1;transform:none}
 }
+
+/* Portfolio status and Shree Herbals feature */
+.project-status{display:inline-block;font:10px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;padding:5px 9px;border:1px solid #e6b96880;border-radius:100px;color:#f4cc88;vertical-align:middle;margin-left:8px}.project-light .project-status{color:#694400;border-color:#69440080}.project-status.status-live{color:#a7efb8;border-color:#a7efb880}.bg-herbals{background:radial-gradient(ellipse at 50% 35%,#405e46,#17291e 65%,#101a13)}.herbals-art{width:78%;height:85%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(ellipse at top,#fff9e9,#e4e9d4);color:#304a34;border-radius:14px;box-shadow:0 35px 65px #0007;text-align:center;transform:rotate(-2deg);transition:transform .6s}.project:hover .herbals-art{transform:rotate(0)}.herbals-art strong{font:normal clamp(42px,8vw,110px)/.88 Georgia,serif;letter-spacing:-.05em}.herbals-art span,.herbals-art small{font:11px "DM Mono",monospace;letter-spacing:.12em}.herbals-art small{letter-spacing:0}@media(max-width:600px){.herbals-art{width:94%;gap:12px}.project-status{font-size:9px;margin-left:4px;padding:4px 7px}.herbals-art span{font-size:9px}}
+
+
+/* Cinematic texture and scroll treatment — original brand palette retained. */
+:root {
+  --scroll-progress: 0;
+  --hero-drift: 0px;
+  --hero-grid-drift: 0px;
+  --electric-blue: #287cff;
+}
+body {
+  background: #101114;
+  background-image: radial-gradient(ellipse at 90% 24%, #14213b50, transparent 35%),
+                    radial-gradient(ellipse at 8% 64%, #10254345, transparent 40%);
+}
+.noise {
+  inset: 0;
+  background-size: 160px 160px;
+  background-repeat: repeat;
+  opacity: .07;
+  mix-blend-mode: normal;
+  animation: none;
+}
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  z-index: 160;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--electric-blue), var(--nova-accent));
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress));
+  box-shadow: 0 0 14px #287cff88;
+}
+.hero { isolation: isolate; background: #101217; }
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -16%;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 74% 38%, #286dff40, transparent 36%),
+              radial-gradient(ellipse at 32% 82%, #22e5ef14, transparent 37%);
+  animation: ambient-drift 13s ease-in-out infinite alternate;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, #d5e7ff66 .7px, transparent 1px);
+  background-size: 7px 7px;
+  mask-image: radial-gradient(ellipse at 76% 39%, #000 3%, #0009 27%, transparent 64%);
+  opacity: .29;
+  z-index: -1;
+}
+.hero-grid { opacity: .65; translate: 0 var(--hero-grid-drift); }
+.hero-logo-badge { translate: 0 var(--hero-drift); }
+.globe-aura {
+  background: radial-gradient(circle, #287cff35 0%, #22e5ef12 37%, transparent 70%);
+}
+@keyframes ambient-drift {
+  from { transform: translate3d(-2%, 0, 0) scale(1); opacity: .77; }
+  to { transform: translate3d(2%, 3%, 0) scale(1.07); opacity: 1; }
+}
+.works {
+  background: radial-gradient(ellipse at 12% 10%, #18356132, transparent 36%);
+}
+.services {
+  background: radial-gradient(ellipse at 100% 65%, #14346b24, transparent 54%);
+}
+.manifesto {
+  background: radial-gradient(ellipse at 50% 66%, #183b7338, transparent 62%);
+}
+.manifesto-orb {
+  background: radial-gradient(circle at 35% 30%, #287cff40, transparent 52%),
+              radial-gradient(circle at 70% 70%, #22e5ef15, transparent 50%);
+}
+/* Intersection-driven reveals; no content remains blurred after entry. */
+.reveal {
+  transition: opacity .85s cubic-bezier(.16,1,.3,1),
+              transform .85s cubic-bezier(.16,1,.3,1),
+              filter .8s ease-out;
+}
+.motion-enabled .reveal:not(.visible) {
+  opacity: 0;
+  transform: translateY(28px);
+  filter: blur(7px);
+}
+.motion-enabled .reveal.visible,
+.motion-enabled .reveal:focus-within {
+  opacity: 1; transform: none; filter: none;
+}
+.delay { transition-delay: .10s; }
+.delay2 { transition-delay: .18s; }
+.delay3 { transition-delay: .26s; }
+.project-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, #fff6 .65px, transparent .95px) 0 0 / 8px 8px;
+  mask-image: radial-gradient(ellipse at 65% 40%, #000, transparent 75%);
+  opacity: .12;
+  pointer-events: none;
+}
+.project {
+  flex-shrink: 0;
+  border-radius: 10px;
+  scroll-margin-top: 110px;
+}
+.project:focus-visible { z-index: 10; }
+/* Native sticky stacking: no scroll hijacking and no animation library. */
+@media (min-width: 901px) and (min-height: 700px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .project-list { gap: clamp(36px, 5vw, 80px); isolation: isolate; }
+  .project-list > .project {
+    position: sticky;
+    top: calc(102px + var(--stack-index, 0) * 15px);
+    z-index: calc(1 + var(--stack-index, 0));
+    height: min(68vh, 740px, 55vw);
+    max-height: calc(100vh - 165px);
+    aspect-ratio: auto;
+    box-shadow: 0 -12px 48px #0006, 0 18px 65px #0007;
+  }
+  .project-list > .project:nth-child(1) { --stack-index: 0; }
+  .project-list > .project:nth-child(2) { --stack-index: 1; }
+  .project-list > .project:nth-child(3) { --stack-index: 2; }
+  .project-list > .project:nth-child(4) { --stack-index: 3; }
+  .project-list > .project:focus-visible { z-index: 10; }
+  .project-image-wrap,.paws-image-wrap { top: 5%; height: 66%; }
+  .project-info h3 { font-size: clamp(35px, 4.2vw, 65px); }
+}
+@media(max-width:800px), (pointer:coarse) {
+  .noise { opacity: .06; }
+  .hero::before { animation: none; }
+  .hero::after { background-size: 8px 8px; opacity: .22; }
+  .hero-logo-badge,.hero-grid { translate: none; }
+  .motion-enabled .reveal:not(.visible) { filter: blur(3px); transform: translateY(14px); }
+  .reveal { transition-duration: .55s; }
+  .globe-orbit-3,.globe-dot,.hero-logo-badge,.hero-orb,.manifesto-orb { animation: none; }
+  .project-image,.project:hover .project-image { transform: none; }
+  .project-glow { filter: blur(35px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-logo-badge,.hero-grid { translate: none; }
+  .motion-enabled .reveal:not(.visible), .motion-enabled .reveal.visible {
+    opacity: 1; transform: none; filter: none;
+  }
+  .scroll-progress { display: none; }
+}

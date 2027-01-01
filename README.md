@@ -23,3 +23,12 @@ Open http://localhost:5500. No build step or npm installation is required.
 - Existing Google Fonts links are retained; the site uses fallback fonts if offline.
 
 The enquiry form prepares an email draft for the visitor. It does not send emails automatically or store information. Confirm the existing contact mailbox before publishing.
+
+## Cinematic scroll update
+
+- Fine static grain plus a dotted spotlight, animated electric-blue and cyan ambient glow.
+- Native smooth anchor navigation, scroll progress indicator and desktop hero parallax.
+- Blur-to-clear section reveals; desktop portfolio cards stack with CSS sticky positioning.
+- Small screens and short viewports keep the normal card flow; touch devices use lighter effects.
+- Reduced-motion preferences disable stacking and parallax.
+- Shree Herbals links to https://shreeherbals.com/; the three other projects remain marked Under construction.
