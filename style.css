@@ -371,3 +371,25 @@ body {
   }
   .scroll-progress { display: none; }
 }
+@media (max-width: 800px) and (prefers-reduced-motion: no-preference) {
+
+  .project-list {
+    position: relative;
+    isolation: isolate;
+    gap: 28px;
+  }
+
+  .project-list > .project {
+    position: sticky;
+    top: calc(85px + var(--stack-index, 0) * 10px);
+    z-index: calc(1 + var(--stack-index, 0));
+    box-shadow: 0 -8px 25px #0005;
+    flex-shrink: 0;
+  }
+
+  .project:nth-child(1) { --stack-index: 0; }
+  .project:nth-child(2) { --stack-index: 1; }
+  .project:nth-child(3) { --stack-index: 2; }
+  .project:nth-child(4) { --stack-index: 3; }
+
+}
